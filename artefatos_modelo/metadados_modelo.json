@@ -1,0 +1,14 @@
+{
+  "nome_modelo": "MLPClassifier - Falhas Industriais",
+  "features": [
+    "temperatura_motor",
+    "vibracao_motor",
+    "corrente_motor",
+    "pressao_sistema",
+    "tempo_ciclo"
+  ],
+  "target": "falha_esperada_regra",
+  "versao": "1.0",
+  "descricao": "Modelo demonstrativo para inferência via FastAPI.",
+  "limiar_falha": 0.5
+}
